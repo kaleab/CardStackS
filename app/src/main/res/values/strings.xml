@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">CardStackSwip</string>
+    <string name="nav_title">Car Stack</string>
+    <string name="nav_subtitle">Swipe cards between stacks</string>
+    <string name="left_stack_label">Received Cards</string>
+    <string name="right_stack_label">Swipe Left to Send</string>
+    <string name="view_details">View Details</string>
+    <string name="car_image_description">Car image</string>
+</resources>
