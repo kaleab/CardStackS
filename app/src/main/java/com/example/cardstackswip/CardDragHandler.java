@@ -1,5 +1,6 @@
 package com.example.cardstackswip;
 
+import android.annotation.SuppressLint;
 import android.view.MotionEvent;
 import android.view.View;
 import android.widget.Button;
@@ -38,6 +39,7 @@ public class CardDragHandler {
         this.rightStackContainer = rightStackContainer;
     }
 
+    @SuppressLint("ClickableViewAccessibility")
     public void attachSwipeListener(View cardView, View viewDetailsButton, Card card,
                                     StackSide side) {
         cardView.setOnTouchListener((view, event) -> {

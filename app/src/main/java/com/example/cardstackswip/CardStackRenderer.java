@@ -83,7 +83,7 @@ public class CardStackRenderer {
 
     private void addCardToContainer(FrameLayout container, Card card, boolean isTopCard,
                                     int depthFromTop, int maxDepth, StackSide side) {
-        View cardView = createCardView(card, isTopCard, depthFromTop, maxDepth, side);
+        View cardView = createCardView(container, card, isTopCard, depthFromTop, maxDepth, side);
         FrameLayout.LayoutParams layoutParams = new FrameLayout.LayoutParams(
                 FrameLayout.LayoutParams.MATCH_PARENT,
                 FrameLayout.LayoutParams.WRAP_CONTENT
@@ -96,9 +96,9 @@ public class CardStackRenderer {
         }
     }
 
-    private View createCardView(Card card, boolean isTopCard, int depthFromTop, int maxDepth,
-                                StackSide side) {
-        View cardView = inflater.inflate(R.layout.item_card, null, false);
+    private View createCardView(FrameLayout container, Card card, boolean isTopCard,
+                                int depthFromTop, int maxDepth, StackSide side) {
+        View cardView = inflater.inflate(R.layout.item_card, container, false);
 
         ImageView carImage = cardView.findViewById(R.id.carImage);
         TextView carName = cardView.findViewById(R.id.carName);
